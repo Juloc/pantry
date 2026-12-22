@@ -16,7 +16,7 @@ Out: online ordering, offers and leaflets, prices and budgets (`finance`), nutri
 
 ## What exists today (stock-taking)
 
-- **Mealie** (stack `mealie`, v3.29.0, SQLite) was looked at read-only on 2026-12-11: 2 people in one household, 8 recipes (last one 2026-03), one week of meal plan (2025-04), **one shopping list with 0 items, never used**. The 222 foods and 21 labels are Mealie's default seed. **Nothing to take over for pantry.** Whether Mealie stays is `cook`'s decision.
+- **Mealie** was looked at read-only on 2026-12-11: 2 people in one household, 8 recipes (last one 2026-03), one week of meal plan (2025-04), **one shopping list with 0 items, never used**. The 222 foods and 21 labels are Mealie's default seed. **Nothing to take over for pantry.** Whether Mealie stays is `cook`'s decision.
 - No other shopping-list app was found on the server. Whether the household uses a phone app (Bring!, Keep or similar) today is a question for the owner; an import is not planned.
 - `cook` and `life` are drafts too (scope questions only). Both already agree with the boundary below.
 
@@ -110,14 +110,14 @@ The owner's answers of 2026-12-12 (asked with the mockups):
 The owner's answers of 2026-12-13 (two forms; features of other apps in `docs/FEATURES.md`; his words where he added some):
 
 5. **Adding:** suggestions while typing; one sentence becomes several items (AI); pasting a text, one line per item. No photo of a paper list.
-6. **In the shop:** an order per shop; the order is learned from ticking; several lists; a reminder at the shop: "Beides, später echte App" — now the shop is recognised when the app is opened there, plus a reminder by time; a real reminder by location waits for a phone app.
+6. **In the shop:** an order per shop; the order is learned from ticking; several lists; a reminder at the shop (both, a real phone app later): now the shop is recognised when the app is opened there, plus a reminder by time; a real reminder by location waits for a phone app.
 7. **Family:** live and push; who added an item; the desk widget; the JulOS assistant adds items.
 8. **Produkte:** aisles and shops stay in pantry; Produkte owns foods and products (barcode, nutrition, sub-ingredients). pantry works without Produkte.
 9. **Below the minimum:** a suggestion above the list, one tap adds it; never added by itself.
 10. **After shopping:** ticked items go into the stock with proposed amounts and best-before dates that can be corrected or skipped.
-11. **Stock extras:** a warning before best-before (cook may propose recipes that use it up); barcode scan (through Produkte); receipts fill the stock; prices per item. His words: "Preise und Rabatte aus Katalogen? Planen wie viel wird der Einkauf kosten, vielleicht gehören die Daten aber eher in Produkte, aber pantry kann schon Schätzung daraus anzeigen."
+11. **Stock extras:** a warning before best-before (cook may propose recipes that use it up); barcode scan (through Produkte); receipts fill the stock; prices per item.
 12. **Prices:** first from the household's own receipts, offers from leaflets later (they need an outside source).
-13. **Putting away** (his question: "welche Tüte beim Einkaufen direkt vorsortieren, Bad die Drogerie-Sachen"): places; the target place shown in the shop to pack bags by place; a put-away list by place after "Fertig".
+13. **Putting away** (packing bags by place at the checkout): places; the target place shown in the shop to pack bags by place; a put-away list by place after "Fertig".
 14. **Storing:** opened or closed (shorter shelf life once opened, maybe another place); frozen with its date and a warning (cook may remind to thaw); storage tips per food. The general knowledge (where, freezable, days once opened) lives in Produkte; the household's own places stay in pantry.
 
 Still open, to settle when building starts: the app's visible name ("Pantry" in the mockup), the accent colour, the default aisle order, and who plans the Produkte app.
